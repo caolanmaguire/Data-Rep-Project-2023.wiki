@@ -36,10 +36,20 @@ Nothing super interesting here I'm afraid - this is the homepage to describe wha
 This is the page where in theory members of the public would add complaints they have - they must have their coordinates - if I were to make adjustments to this website I'd like to use location services to track the location of the phone so the user actually doesn't have to input this data. I could've easily done this if I was sure the user was using a chrome based browser but that isn't something I can be sure off and as this is a project that my grade depnds on, I didn't want to risk it. I'd also like to add the ability to upload a photo or video.
 
 At the minute, the inputs are as follows :
+
+
 Title of the problem => Title that will be shown on task - important it's short and to the point
+
+
 Describe the problem => a little bit more text so the user can describe in detail the issue
+
+
 Latitude => the latitude coordinates of the issue
+
+
 Longitude => the longitude coordinates of the issue
+
+
 Your contact details => your phone number - this is added into a tel a link so it's important it's a phone number
 
 ### Live reports
