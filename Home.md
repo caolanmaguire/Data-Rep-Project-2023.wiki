@@ -2,6 +2,9 @@
 # FixMyStreets.ie Wiki!
 Welcome to the wiki page for fixmystreets.ie. below we have a video walkthrough of the project, screenshots of the pages on the website, and a writeup of the feaures you may not notice on first note.
 
+## Merits Attention!
+I think the iframes I used in this app merits attention. They add a lot to the project. I'd originally considered used the npm library to create the google maps but found using simple html with a parsed url made the application more lightweight and was easier to use.
+
 # Video Walkthrough of website!
 https://www.loom.com/embed/1e31b43bb42142afb0797954ec350642?sid=28b028c1-ebb3-4a73-9362-8ffafebdce8d
 [![IMAGE ALT TEXT HERE](https://github.com/calsickofthis/Data-Rep-Project-2023/assets/36414229/52bba214-af24-460c-8fa8-814330c99762)](https://www.loom.com/embed/1e31b43bb42142afb0797954ec350642?sid=28b028c1-ebb3-4a73-9362-8ffafebdce8d)
